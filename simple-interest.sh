@@ -6,7 +6,7 @@
 read -p "Enter principal amount (P): " P
 read -p "Enter rate of interest (R in %): " R
 read -p "Enter time period (T in years): " T
-
+d
 # Calculate simple interest
 SI=$(( P * R * T / 100 ))
 
